@@ -2,7 +2,7 @@
 <html lang="tg">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#0f172a">
 <title>Тестҳо — Фонетикаи забони англисӣ</title>
 <style>
@@ -14,12 +14,12 @@
     --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.35);
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html,body{height:100%}
+  html,body{height:100%;touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior-y:none}
   body{
     margin:0;
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
     background:radial-gradient(1200px 600px at 50% -10%, #1e3a5f 0%, var(--bg) 55%, #0a0f1c 100%);
-    color:var(--text); min-height:100dvh; display:flex; flex-direction:column;
+    color:var(--text); min-height:100vh; min-height:100svh; min-height:100dvh; display:flex; flex-direction:column;
     overflow-x:hidden; -webkit-font-smoothing:antialiased;
   }
   .bg-orb{position:fixed;border-radius:50%;filter:blur(60px);opacity:.35;pointer-events:none;z-index:0;will-change:transform}
@@ -28,8 +28,9 @@
   @keyframes float1{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,40px)}}
   @keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,-30px)}}
 
-  .wrap{position:relative;z-index:1;width:100%;max-width:1100px;margin:0 auto;padding:16px;
-    padding-bottom:calc(16px + env(safe-area-inset-bottom));flex:1;display:flex;flex-direction:column}
+  .wrap{position:relative;z-index:1;width:100%;max-width:1100px;margin:0 auto;
+    padding:max(14px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(18px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+    flex:1;display:flex;flex-direction:column}
 
   header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 4px 14px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:clamp(16px,4.2vw,20px)}
@@ -189,13 +190,68 @@
 
   .hidden{display:none !important}
   @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
-  @media(max-width:360px){
-    .wrap{padding:12px}
-    .subject-card{padding:15px}
-    .question-card{padding:15px}
-    .option{padding:12px 13px;gap:10px}
+  .subject-card h2,.question-card .q-text,.option,.feedback,.modal h3,.modal .sub{overflow-wrap:anywhere;word-break:break-word}
+  .option>span:last-child{flex:1;min-width:0}
+
+  /* Приоритетная адаптация: Poco X8 Pro (393–430px) и Tecno Spark 10C (~360px) */
+  @media(max-width:440px){
+    .wrap{
+      padding:max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+    }
+    header{padding:4px 2px 10px}
+    .brand .logo{width:36px;height:36px;font-size:18px}
+    .hero{padding:4px 4px 14px}
+    .hero h1{font-size:clamp(22px,6.2vw,28px)}
+    .hero p{font-size:13px;line-height:1.35}
+    .subjects{gap:12px;padding:2px}
+    .subject-card{padding:16px;gap:8px}
+    .card-icon{width:46px;height:46px;font-size:23px;border-radius:12px}
+    .subject-card .go{padding:10px 15px;font-size:13.5px}
+    .test-top{gap:8px;padding:2px 0 10px}
+    .btn-exit{padding:9px 12px;font-size:13px;flex:0 0 auto}
+    .test-title{font-size:15px}
+    .progress-wrap{font-size:12.5px;margin-bottom:10px}
+    .question-card{padding:16px;margin-bottom:12px}
+    .question-card .q-text{font-size:16px;line-height:1.42}
+    .options{gap:9px}
+    .option{padding:13px 14px;gap:10px;font-size:14.5px;min-height:48px;align-items:center}
+    .option .mark{width:26px;height:26px;font-size:12.5px}
+    .test-actions{padding-top:12px;gap:8px}
+    .btn{min-width:0;padding:13px 14px;font-size:14.5px;min-height:48px}
+    .modal{padding:18px 16px;border-radius:20px;max-height:88dvh}
     .count-grid{gap:8px}
-    .count-btn{padding:12px 4px;font-size:14px}
+    .count-btn{padding:13px 4px;font-size:15px;min-height:56px}
+    .hist-item{padding:11px 12px;gap:10px}
+    .result-card{padding:24px 16px}
+    .result-score{font-size:38px}
+  }
+
+  /* Тонкая подстройка под компактный экран Tecno Spark 10C (~360px) */
+  @media(max-width:375px){
+    .bg-orb{filter:blur(44px);opacity:.28}
+    .orb1{width:190px;height:190px;top:-60px;left:-60px}
+    .orb2{width:210px;height:210px;bottom:-80px;right:-70px}
+    .wrap{
+      padding:max(10px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left));
+    }
+    .subject-card{padding:14px}
+    .question-card{padding:14px}
+    .question-card .q-text{font-size:15px}
+    .option{padding:12px 12px;gap:9px;font-size:14px}
+    .option .mark{width:24px;height:24px;font-size:12px}
+    .count-grid{gap:7px}
+    .count-btn{padding:11px 3px;font-size:14px;min-height:52px}
+    .btn-exit{padding:8px 10px;font-size:12.5px}
+    .test-title{font-size:14px}
+    .btn{padding:12px 12px;font-size:14px}
+  }
+
+  /* Горизонтальная ориентация на телефонах */
+  @media(max-height:500px) and (orientation:landscape){
+    .subjects{grid-template-columns:repeat(3,1fr);gap:10px}
+    .hero{padding:2px 4px 10px}
+    .modal{max-height:92dvh;padding:14px}
+    .bg-orb{display:none}
   }
 </style>
 </head>
@@ -806,6 +862,17 @@ $('homeBtn').addEventListener('click', () => showScreen('homeScreen'));
 /* =========================================================
    СТАРТ
    ========================================================= */
+/* Блокировка увеличения двумя пальцами (pinch-to-zoom) */
+document.addEventListener('touchstart', e => {
+  if (e.touches.length > 1) e.preventDefault();
+}, { passive: false });
+document.addEventListener('touchmove', e => {
+  if (e.touches.length > 1) e.preventDefault();
+}, { passive: false });
+['gesturestart', 'gesturechange', 'gestureend'].forEach(ev => {
+  document.addEventListener(ev, e => e.preventDefault(), { passive: false });
+});
+
 loadTests();
 </script>
 </body>
