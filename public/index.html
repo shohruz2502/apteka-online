@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<title>Тестҳо — Фонетикаи забони англисӣ</title>
+<style>
+  :root{
+    --bg:#0f172a;
+    --bg2:#1e293b;
+    --card:#1e293b;
+    --card2:#273449;
+    --accent:#38bdf8;
+    --accent2:#818cf8;
+    --ok:#22c55e;
+    --bad:#ef4444;
+    --text:#e2e8f0;
+    --muted:#94a3b8;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:radial-gradient(1200px 600px at 50% -10%, #1e3a5f 0%, var(--bg) 55%, #0a0f1c 100%);
+    color:var(--text);
+    min-height:100dvh;
+    display:flex;
+    flex-direction:column;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ===== Декоративный фон (лёгкий, без тяжёлых эффектов) ===== */
+  .bg-orb{
+    position:fixed;
+    border-radius:50%;
+    filter:blur(60px);
+    opacity:.35;
+    pointer-events:none;
+    z-index:0;
+    will-change:transform;
+  }
+  .orb1{width:260px;height:260px;background:#38bdf8;top:-80px;left:-80px;animation:float1 14s ease-in-out infinite}
+  .orb2{width:300px;height:300px;background:#818cf8;bottom:-120px;right:-90px;animation:float2 18s ease-in-out infinite}
+  @keyframes float1{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,40px)}}
+  @keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,-30px)}}
+
+  .wrap{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:1100px;
+    margin:0 auto;
+    padding:16px;
+    padding-bottom:calc(16px + env(safe-area-inset-bottom));
+    flex:1;
+    display:flex;
+    flex-direction:column;
+  }
+
+  /* ===== Шапка ===== */
+  header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:8px 4px 14px;
+  }
+  .brand{
+    display:flex;align-items:center;gap:10px;
+    font-weight:700;
+    font-size:clamp(16px,4.2vw,20px);
+    letter-spacing:.2px;
+  }
+  .brand .logo{
+    width:38px;height:38px;border-radius:12px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    display:grid;place-items:center;
+    font-size:20px;
+    box-shadow:0 6px 18px rgba(56,189,248,.35);
+    flex:0 0 auto;
+  }
+  .brand small{display:block;font-weight:400;font-size:11px;color:var(--muted)}
+
+  /* ===== Заголовок главной ===== */
+  .hero{
+    text-align:center;
+    padding:6px 8px 18px;
+    animation:fadeUp .5s ease both;
+  }
+  .hero h1{
+    margin:0 0 8px;
+    font-size:clamp(22px,6vw,34px);
+    line-height:1.15;
+    background:linear-gradient(90deg,#e2e8f0,#7dd3fc,#a5b4fc);
+    -webkit-background-clip:text;background-clip:text;
+    color:transparent;
+  }
+  .hero p{margin:0;color:var(--muted);font-size:clamp(13px,3.4vw,15px)}
+
+  /* ===== Сетка предметов ===== */
+  .subjects{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:14px;
+    padding:4px;
+  }
+  @media(min-width:640px){
+    .subjects{grid-template-columns:repeat(3,1fr)}
+  }
+
+  .subject-card{
+    position:relative;
+    border:none;
+    cursor:pointer;
+    text-align:left;
+    color:var(--text);
+    background:linear-gradient(160deg,var(--card),var(--card2));
+    border-radius:var(--radius);
+    padding:18px;
+    box-shadow:var(--shadow);
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    overflow:hidden;
+    transition:transform .18s ease, box-shadow .18s ease;
+    animation:fadeUp .45s ease both;
+    font:inherit;
+    width:100%;
+    -webkit-user-select:none;user-select:none;
+  }
+  .subject-card:nth-child(1){animation-delay:.05s}
+  .subject-card:nth-child(2){animation-delay:.12s}
+  .subject-card:nth-child(3){animation-delay:.19s}
+  .subject-card:active{transform:scale(.98)}
+  @media(hover:hover){
+    .subject-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(0,0,0,.45)}
+  }
+  .subject-card::after{
+    content:"";
+    position:absolute;inset:0;
+    background:radial-gradient(300px 120px at var(--mx,50%) var(--my,0%),rgba(56,189,248,.18),transparent 70%);
+    opacity:0;transition:opacity .25s;
+    pointer-events:none;
+  }
+  @media(hover:hover){.subject-card:hover::after{opacity:1}}
+
+  .card-icon{
+    width:52px;height:52px;border-radius:14px;
+    display:grid;place-items:center;
+    font-size:26px;
+    background:rgba(56,189,248,.12);
+    border:1px solid rgba(56,189,248,.25);
+    flex:0 0 auto;
+  }
+  .subject-card h2{margin:0;font-size:clamp(16px,4vw,18px)}
+  .subject-card .meta{color:var(--muted);font-size:13px;margin:0}
+  .subject-card .go{
+    margin-top:auto;
+    align-self:flex-start;
+    display:inline-flex;align-items:center;gap:8px;
+    padding:10px 16px;
+    border-radius:12px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#07111f;
+    font-weight:700;
+    font-size:14px;
+    box-shadow:0 6px 16px rgba(56,189,248,.3);
+    transition:transform .15s;
+  }
+  .subject-card:active .go{transform:scale(.96)}
+
+  /* ===== Экран теста ===== */
+  .screen{display:none;animation:fadeUp .35s ease both}
+  .screen.active{display:block;flex:1;display:flex;flex-direction:column}
+
+  .test-top{
+    display:flex;align-items:center;gap:10px;
+    padding:6px 4px 12px;
+  }
+  .btn-exit{
+    border:none;cursor:pointer;
+    display:inline-flex;align-items:center;gap:6px;
+    background:rgba(239,68,68,.12);
+    color:#fca5a5;
+    border:1px solid rgba(239,68,68,.3);
+    padding:9px 14px;border-radius:12px;
+    font:inherit;font-weight:600;font-size:14px;
+    transition:background .15s, transform .15s;
+  }
+  .btn-exit:active{transform:scale(.96);background:rgba(239,68,68,.22)}
+
+  .test-title{
+    flex:1;
+    min-width:0;
+    font-weight:700;
+    font-size:clamp(14px,3.8vw,17px);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+
+  .progress-wrap{
+    display:flex;align-items:center;gap:10px;
+    font-size:13px;color:var(--muted);
+    margin-bottom:12px;
+  }
+  .progress-bar{
+    flex:1;height:8px;border-radius:99px;
+    background:rgba(148,163,184,.18);
+    overflow:hidden;
+  }
+  .progress-fill{
+    height:100%;width:0%;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+    border-radius:99px;
+    transition:width .3s ease;
+  }
+
+  .question-card{
+    background:linear-gradient(160deg,var(--card),var(--card2));
+    border-radius:var(--radius);
+    padding:18px;
+    box-shadow:var(--shadow);
+    margin-bottom:14px;
+    animation:fadeUp .3s ease both;
+  }
+  .question-card .q-num{
+    font-size:12px;color:var(--accent);
+    font-weight:700;letter-spacing:.5px;
+    text-transform:uppercase;
+    margin-bottom:8px;
+  }
+  .question-card .q-text{
+    font-size:clamp(15px,4.2vw,18px);
+    line-height:1.45;
+    font-weight:600;
+    margin:0;
+  }
+
+  .options{display:flex;flex-direction:column;gap:10px}
+  .option{
+    position:relative;
+    display:flex;align-items:flex-start;gap:12px;
+    width:100%;
+    text-align:left;
+    padding:14px 16px;
+    border-radius:14px;
+    border:1.5px solid rgba(148,163,184,.22);
+    background:rgba(15,23,42,.45);
+    color:var(--text);
+    font:inherit;
+    font-size:clamp(14px,3.8vw,15px);
+    line-height:1.4;
+    cursor:pointer;
+    transition:border-color .15s, background .15s, transform .15s;
+  }
+  .option:active{transform:scale(.99)}
+  .option .mark{
+    flex:0 0 auto;
+    width:26px;height:26px;border-radius:8px;
+    display:grid;place-items:center;
+    font-weight:700;font-size:13px;
+    background:rgba(148,163,184,.16);
+    color:var(--muted);
+    transition:all .15s;
+  }
+  @media(hover:hover){
+    .option:hover:not(.disabled){border-color:rgba(56,189,248,.6);background:rgba(56,189,248,.08)}
+  }
+  .option.correct{
+    border-color:var(--ok);
+    background:rgba(34,197,94,.12);
+  }
+  .option.correct .mark{background:var(--ok);color:#052e16}
+  .option.wrong{
+    border-color:var(--bad);
+    background:rgba(239,68,68,.12);
+  }
+  .option.wrong .mark{background:var(--bad);color:#450a0a}
+  .option.disabled{cursor:default;opacity:.92}
+
+  .feedback{
+    margin-top:12px;
+    padding:12px 14px;
+    border-radius:12px;
+    font-size:14px;
+    font-weight:600;
+    display:none;
+    animation:fadeUp .25s ease both;
+  }
+  .feedback.show{display:block}
+  .feedback.good{background:rgba(34,197,94,.14);color:#86efac;border:1px solid rgba(34,197,94,.3)}
+  .feedback.bad{background:rgba(239,68,68,.14);color:#fca5a5;border:1px solid rgba(239,68,68,.3)}
+
+  .test-actions{
+    margin-top:auto;
+    padding-top:16px;
+    display:flex;gap:10px;
+    flex-wrap:wrap;
+  }
+  .btn{
+    flex:1;
+    min-width:140px;
+    border:none;cursor:pointer;
+    padding:14px 18px;
+    border-radius:14px;
+    font:inherit;font-weight:700;font-size:15px;
+    transition:transform .15s, filter .15s;
+  }
+  .btn:active{transform:scale(.97)}
+  .btn-primary{
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#07111f;
+    box-shadow:0 8px 20px rgba(56,189,248,.3);
+  }
+  .btn-ghost{
+    background:rgba(148,163,184,.12);
+    color:var(--text);
+    border:1px solid rgba(148,163,184,.25);
+  }
+  .btn[disabled]{opacity:.45;cursor:not-allowed;filter:grayscale(.4)}
+
+  /* ===== Результат ===== */
+  .result-card{
+    background:linear-gradient(160deg,var(--card),var(--card2));
+    border-radius:var(--radius);
+    padding:28px 20px;
+    box-shadow:var(--shadow);
+    text-align:center;
+    animation:fadeUp .4s ease both;
+  }
+  .result-emoji{font-size:54px;margin-bottom:6px;display:block;animation:pop .5s ease both}
+  .result-card h2{margin:0 0 6px;font-size:22px}
+  .result-score{
+    font-size:42px;font-weight:800;
+    background:linear-gradient(90deg,#7dd3fc,#a5b4fc);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    margin:10px 0 4px;
+  }
+  .result-card p{color:var(--muted);margin:0 0 18px}
+
+  .loading{
+    text-align:center;padding:40px 0;color:var(--muted);
+  }
+  .spinner{
+    width:36px;height:36px;border-radius:50%;
+    border:3px solid rgba(148,163,184,.25);
+    border-top-color:var(--accent);
+    margin:0 auto 12px;
+    animation:spin .8s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes pop{0%{transform:scale(.5);opacity:0}70%{transform:scale(1.15)}100%{transform:scale(1);opacity:1}}
+
+  .hidden{display:none !important}
+
+  /* Уменьшаем анимации для слабых устройств */
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important}
+  }
+  /* Совсем маленькие экраны (Tecno Spark и т.п.) */
+  @media(max-width:360px){
+    .wrap{padding:12px}
+    .subject-card{padding:15px}
+    .question-card{padding:15px}
+    .option{padding:12px 13px;gap:10px}
+  }
+</style>
+</head>
+<body>
+
+<div class="bg-orb orb1"></div>
+<div class="bg-orb orb2"></div>
+
+<div class="wrap">
+
+  <!-- ================= ГЛАВНЫЙ ЭКРАН ================= -->
+  <section id="homeScreen" class="screen active">
+    <header>
+      <div class="brand">
+        <div class="logo">🎧</div>
+        <div>
+          Тестҳо
+          <small>Фонетикаи забони англисӣ</small>
+        </div>
+      </div>
+    </header>
+
+    <div class="hero">
+      <h1>Интихоби фан</h1>
+      <p>3 фан · вақт маҳдуд нест · метавонед ҳар вақт бароед</p>
+    </div>
+
+    <div id="subjectsGrid" class="subjects">
+      <!-- Карточки вставляются из JS по данным XML -->
+      <div class="loading" style="grid-column:1/-1">
+        <div class="spinner"></div>
+        Боркунӣ...
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ЭКРАН ТЕСТА ================= -->
+  <section id="testScreen" class="screen">
+    <div class="test-top">
+      <button class="btn-exit" id="exitBtn" type="button">✕ Баромадан</button>
+      <div class="test-title" id="testTitle">Тест</div>
+    </div>
+
+    <div class="progress-wrap">
+      <span id="progressText">0 / 0</span>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+
+    <div id="questionArea">
+      <div class="question-card">
+        <div class="q-num" id="qNum">Савол 1</div>
+        <p class="q-text" id="qText">...</p>
+      </div>
+      <div class="options" id="options"></div>
+      <div class="feedback" id="feedback"></div>
+    </div>
+
+    <div class="test-actions" id="testActions">
+      <button class="btn btn-primary" id="nextBtn" type="button" disabled>Навбатӣ →</button>
+    </div>
+  </section>
+
+  <!-- ================= ЭКРАН РЕЗУЛЬТАТА ================= -->
+  <section id="resultScreen" class="screen">
+    <div class="result-card">
+      <span class="result-emoji" id="resultEmoji">🎉</span>
+      <h2 id="resultTitle">Натиҷа</h2>
+      <div class="result-score" id="resultScore">0 / 0</div>
+      <p id="resultMsg"></p>
+      <div class="test-actions">
+        <button class="btn btn-primary" id="retryBtn" type="button">Аз нав</button>
+        <button class="btn btn-ghost" id="homeBtn" type="button">Ба асосӣ</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+/* =========================================================
+   ЗАГРУЗКА ТЕСТОВ ИЗ tests.xml
+   ========================================================= */
+const XML_URL = '/tests.xml';
+
+let SUBJECTS = [];          // [{id,title,icon,desc,questions:[{q,options:[...],correct:index}]}]
+let current = null;         // текущий предмет
+let qIndex = 0;
+let score = 0;
+let answered = false;
+
+const $ = id => document.getElementById(id);
+
+/* ---------- Показ экранов ---------- */
+function showScreen(id){
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  $(id).classList.add('active');
+  window.scrollTo({top:0, behavior:'instant' in window ? 'auto' : 'auto'});
+}
+
+/* ---------- Загрузка XML ---------- */
+async function loadTests(){
+  try{
+    const res = await fetch(XML_URL, {cache:'no-store'});
+    if(!res.ok) throw new Error('HTTP ' + res.status);
+    const text = await res.text();
+    const xml = new DOMParser().parseFromString(text, 'application/xml');
+
+    if(xml.querySelector('parsererror')){
+      throw new Error('Хатои XML');
+    }
+
+    const subjectNodes = xml.querySelectorAll('subject');
+    SUBJECTS = [];
+
+    subjectNodes.forEach((sub, si) => {
+      const id = sub.getAttribute('id') || ('subject' + si);
+      const title = (sub.querySelector('title')?.textContent || ('Фан ' + (si+1))).trim();
+      const icon = (sub.querySelector('icon')?.textContent || '📘').trim();
+      const desc = (sub.querySelector('desc')?.textContent || '').trim();
+
+      const questions = [];
+      sub.querySelectorAll('question').forEach(qn => {
+        const qtext = (qn.querySelector('text')?.textContent || '').trim();
+        const opts = [];
+        qn.querySelectorAll('option').forEach(on => {
+          opts.push({
+            text: (on.textContent || '').trim(),
+            correct: on.getAttribute('correct') === 'true'
+          });
+        });
+        const correctIndex = opts.findIndex(o => o.correct);
+        questions.push({
+          q: qtext,
+          options: opts.map(o => o.text),
+          correct: correctIndex >= 0 ? correctIndex : 0
+        });
+      });
+
+      SUBJECTS.push({ id, title, icon, desc, questions });
+    });
+
+    renderSubjects();
+  }catch(err){
+    console.error(err);
+    $('subjectsGrid').innerHTML = `
+      <div class="loading" style="grid-column:1/-1;color:#fca5a5">
+        ⚠️ Файли tests.xml бор намешавад.<br>
+        <small>Агар файлро дар сервер кушоед, кор мекунад. Хато: ${err.message}</small>
+      </div>`;
+  }
+}
+
+/* ---------- Рендер главного экрана ---------- */
+function renderSubjects(){
+  const grid = $('subjectsGrid');
+  grid.innerHTML = '';
+
+  SUBJECTS.forEach((sub, i) => {
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'subject-card';
+    card.style.setProperty('--d', i);
+    card.innerHTML = `
+      <div class="card-icon">${sub.icon}</div>
+      <h2>${escapeHtml(sub.title)}</h2>
+      <p class="meta">${escapeHtml(sub.desc || ('Саволҳо: ' + sub.questions.length))}</p>
+      <p class="meta">📝 ${sub.questions.length} савол</p>
+      <span class="go">Оғоз кардан →</span>
+    `;
+
+    // лёгкий эффект свечения при движении мыши (только desktop)
+    card.addEventListener('pointermove', e => {
+      if(e.pointerType !== 'mouse') return;
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
+      card.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
+    });
+
+    card.addEventListener('click', () => startTest(sub));
+    grid.appendChild(card);
+  });
+}
+
+function escapeHtml(s){
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[c]));
+}
+
+/* ---------- Старт теста ---------- */
+function startTest(subject){
+  current = subject;
+  qIndex = 0;
+  score = 0;
+  answered = false;
+
+  $('testTitle').textContent = subject.icon + ' ' + subject.title;
+  showScreen('testScreen');
+  renderQuestion();
+}
+
+/* ---------- Рендер вопроса ---------- */
+function renderQuestion(){
+  const total = current.questions.length;
+  const q = current.questions[qIndex];
+  answered = false;
+
+  $('qNum').textContent = `Савол ${qIndex + 1} аз ${total}`;
+  $('qText').textContent = q.q;
+  $('feedback').className = 'feedback';
+  $('feedback').textContent = '';
+  $('progressText').textContent = `${qIndex + 1} / ${total}`;
+  $('progressFill').style.width = ((qIndex) / total * 100) + '%';
+
+  const box = $('options');
+  box.innerHTML = '';
+
+  const letters = ['A','B','C','D','E','F'];
+  q.options.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'option';
+    btn.innerHTML = `<span class="mark">${letters[i] || (i+1)}</span><span>${escapeHtml(opt)}</span>`;
+    btn.addEventListener('click', () => selectOption(i, btn));
+    box.appendChild(btn);
+  });
+
+  $('nextBtn').disabled = true;
+  $('nextBtn').textContent = (qIndex === total - 1) ? 'Анҷом додан ✓' : 'Навбатӣ →';
+
+  // перезапуск лёгкой анимации карточки
+  const card = document.querySelector('#questionArea .question-card');
+  card.style.animation = 'none';
+  void card.offsetWidth;
+  card.style.animation = '';
+}
+
+/* ---------- Выбор ответа ---------- */
+function selectOption(i, btn){
+  if(answered) return;
+  answered = true;
+
+  const q = current.questions[qIndex];
+  const all = [...document.querySelectorAll('#options .option')];
+
+  all.forEach((b, idx) => {
+    b.classList.add('disabled');
+    if(idx === q.correct){
+      b.classList.add('correct');
+    }
+  });
+
+  const fb = $('feedback');
+  if(i === q.correct){
+    score++;
+    btn.classList.add('correct');
+    fb.className = 'feedback show good';
+    fb.textContent = '✅ Дуруст!';
+  }else{
+    btn.classList.add('wrong');
+    fb.className = 'feedback show bad';
+    fb.textContent = '❌ Нодуруст. Ҷавоби дуруст: ' + (q.options[q.correct] || '');
+  }
+
+  $('progressFill').style.width = ((qIndex + 1) / current.questions.length * 100) + '%';
+  $('nextBtn').disabled = false;
+}
+
+/* ---------- Следующий вопрос / финиш ---------- */
+$('nextBtn').addEventListener('click', () => {
+  if(!answered) return;
+  if(qIndex < current.questions.length - 1){
+    qIndex++;
+    renderQuestion();
+  }else{
+    finishTest();
+  }
+});
+
+/* ---------- Завершение ---------- */
+function finishTest(){
+  const total = current.questions.length;
+  const pct = Math.round(score / total * 100);
+
+  $('resultScore').textContent = `${score} / ${total}`;
+
+  let emoji = '🎉', title = 'Натиҷаи олӣ!', msg = '';
+  if(pct >= 90){ emoji='🏆'; title='Натиҷаи олӣ!'; msg='Шумо мавзӯъро ба хубӣ азхуд кардаед.'; }
+  else if(pct >= 70){ emoji='👍'; title='Хуб!'; msg='Натиҷа хуб аст, вале метавонед беҳтар шавед.'; }
+  else if(pct >= 50){ emoji='🙂'; title='Қаноатбахш'; msg='Боз такрор кунед ва натиҷа беҳтар мешавад.'; }
+  else { emoji='📚'; title='Боз омӯзед'; msg='Мавзӯъро такрор кунед ва аз нав кӯшиш кунед.'; }
+
+  $('resultEmoji').textContent = emoji;
+  $('resultTitle').textContent = title;
+  $('resultMsg').textContent = msg + ` (${pct}%)`;
+
+  showScreen('resultScreen');
+}
+
+/* ---------- Выход из теста ---------- */
+$('exitBtn').addEventListener('click', () => {
+  if(confirm('Аз тест баромадан мехоҳед? Натиҷа нигоҳ дошта намешавад.')){
+    showScreen('homeScreen');
+  }
+});
+
+/* ---------- Кнопки результата ---------- */
+$('retryBtn').addEventListener('click', () => startTest(current));
+$('homeBtn').addEventListener('click', () => showScreen('homeScreen'));
+
+/* ---------- Старт ---------- */
+loadTests();
+</script>
+</body>
+</html>

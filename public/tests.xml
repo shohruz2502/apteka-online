@@ -1,0 +1,780 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tests>
+  <subject id="phonetics">
+    <title>Фонетикаи умумӣ</title>
+    <icon>🔤</icon>
+    <desc>Дифтонг, трифтонг, ҳиҷо, садонокҳо</desc>
+
+    <question>
+      <text>Дифтонг чист?</text>
+      <option correct="true">Ба ҳам пайваста омадани ду овози садонок дар як ҳиҷо мебошад.</option>
+      <option>Ду овози ҳамсадо, ки дар як ҳиҷо пайваст талаффуз мегардад.</option>
+      <option>Ду овози садоноке, ки дар як калима пайваст талаффуз мегардад.</option>
+      <option>Ду ҳарфи садоноке, ки дар як калима во мехурад.</option>
+    </question>
+
+    <question>
+      <text>Трифтонг гуфта чиро меноманд?</text>
+      <option correct="true">Се овози садоноке, ки дар як ҳиҷо якҷоя талаффуз мегардад.</option>
+      <option>Се овози ҳамсадо, ки дар як ҳиҷо якҷоя талаффуз мегардад.</option>
+      <option>Се овози садоноке, ки дар як калима талаффуз мегардад.</option>
+      <option>Се овози садоноке, ки дар як калима якҷоя меоянд.</option>
+    </question>
+
+    <question>
+      <text>Монофтонг чист?</text>
+      <option correct="true">Монофтонг - овози садоноке, ки ба ду унсур ҷудо намегардад.</option>
+      <option>Монофтонг - монеъаи овоз дар як ҳиҷо.</option>
+      <option>Монофтонг - як ҳамсадо дар як ҳиҷо.</option>
+      <option>Монофтонг - ду элементи овозӣ дар як ҳиҷо.</option>
+    </question>
+
+    <question>
+      <text>Диаграф чист?</text>
+      <option correct="true">Ду ҳамсадо бо ҳам пайваста омада, комилан дигар овозро ташкил медиҳад.</option>
+      <option>Ду ҳамсадо дар як ҳиҷо</option>
+      <option>Ду садонок бо ҳам пайваста омада, комилан дигар овозро ташкил медиҳад.</option>
+      <option>Ду ҳамсадо ва садонок бо ҳам пайваста омада, комилан дигар овозро ташкил медиҳад.</option>
+    </question>
+
+    <question>
+      <text>Дар илми фонетикаи забони англисӣ "Blend" гуфта чиро меноманд?</text>
+      <option correct="true">Ду ва ё се ҳарф бо ҳам бештар дар аввали калима омада овози ҳамсадоро ташкил медиҳад.</option>
+      <option>Як ҳарф дар аввали калима омада овози ҳамсадоро ташкил медиҳад.</option>
+      <option>Як ва ё ду ҳарф бо ҳам дар калима омада овози садонокро ташкил медиҳад.</option>
+      <option>Се ҳарфи садонок бо ҳам бештар дар аввали калима омада овози ҳамсадоро ташкил медиҳад.</option>
+    </question>
+
+    <question>
+      <text>Дар забони англисӣ чанд намуди ҳиҷо мавҷуд аст?</text>
+      <option correct="true">Чор</option>
+      <option>Ду</option>
+      <option>Панҷ</option>
+      <option>Се</option>
+    </question>
+
+    <question>
+      <text>Ҳиҷоҳои забони англисиро муайян кунед.</text>
+      <option correct="true">Кушода, баста, кушодаи шартӣ ва бастаи шартӣ.</option>
+      <option>Кушода ва кушодаи шартӣ.</option>
+      <option>Кушода ва баста.</option>
+      <option>Баста ва бастаи шартӣ.</option>
+    </question>
+
+    <question>
+      <text>Чанд садонок дар забони англисӣ мавҷуд аст?</text>
+      <option correct="true">6</option>
+      <option>4</option>
+      <option>5</option>
+      <option>3</option>
+    </question>
+
+    <question>
+      <text>Чанд ҳамсадо дар забони англисӣ мавҷуд аст?</text>
+      <option correct="true">21</option>
+      <option>20</option>
+      <option>22</option>
+      <option>19</option>
+    </question>
+
+    <question>
+      <text>Садоноки "a" дар чор намуди ҳиҷо:</text>
+      <option correct="true">{ei}, {æ}, {a:}, {ɛə}</option>
+      <option>{ai}, {æ}, {a:}, {ɛ}</option>
+      <option>{i}, {a}, {a:}, {ɛə}</option>
+      <option>{ei}, {æ}, {a:}, {ə}</option>
+    </question>
+
+    <question>
+      <text>Садоноки "o" дар чор намуди ҳиҷо:</text>
+      <option correct="true">ɘʊ, ɔ, ɔ:, ɔ:</option>
+      <option>ʊ, ɔi, ɔ:, ɔ:</option>
+      <option>ɘ, ɔ, ɔ:, ɔ:</option>
+      <option>ɘʊ, ɔi, ɔ:, ɔ:</option>
+    </question>
+
+    <question>
+      <text>Садоноки "e" дар чор намуди ҳиҷо:</text>
+      <option correct="true">i:, e, ɜ:, ɪɘ.</option>
+      <option>i:, ei, ɜ:, ɪɘ.</option>
+      <option>a:, e, ɜ:, ɪɘ.</option>
+      <option>a:, e, i:, ɪɘ.</option>
+    </question>
+
+    <question>
+      <text>Садоноки "i" дар чор намуди ҳиҷо:</text>
+      <option correct="true">ai, ɪ, ɜ:, aɪɘ</option>
+      <option>ai, ɪ, ɜ:, ɪɘ</option>
+      <option>i, ɪ, ɜ:, aɪɘ</option>
+      <option>a, ɪ, ɜ:, aɪɘ</option>
+    </question>
+
+    <question>
+      <text>Садоноки "y" дар чор намуди ҳиҷо:</text>
+      <option correct="true">ai, ɪ, ɜ:, aiɘ</option>
+      <option>ai, ɪ, ɜ:, ɪɘ</option>
+      <option>i, ɪ, ɜ:, aɪɘ</option>
+      <option>ai, ɪ, iɜ:, aɪɘ</option>
+    </question>
+
+    <question>
+      <text>Садоноки "u" дар чор намуди ҳиҷо:</text>
+      <option correct="true">ju:, u/ʌ, ɜ:, juɘ</option>
+      <option>ju:, u/ʌ, ɜ:, ju</option>
+      <option>ju:, ʌ, ɜ:, ju</option>
+      <option>ju, u/ʌ, ɜ:, uɘ</option>
+    </question>
+  </subject>
+
+  <subject id="transcription">
+    <title>Транскрипсияи калимаҳо</title>
+    <icon>📝</icon>
+    <desc>Овозҳои калимаҳо ва транскрипсия</desc>
+
+    <question>
+      <text>Овози калимаҳои art, bard, berk, birth, dare, dervish-ро муайян намоед.</text>
+      <option correct="true">{a:t], ba:d, bɜ:k, bɜ:Ө, dɛə, dɜ:vɪʃ</option>
+      <option>{at], bad, bɜ:k, bɜ:Ө, dɛə, dɜ:vɪʃ</option>
+      <option>{a:t], ba:d, bek, bɜ:Ө, dɛə, devɪʃ</option>
+      <option>{a:t], ba:d, bek, beӨ, dɛə, dervɪʃ</option>
+    </question>
+
+    <question>
+      <text>Овози калимаҳои look, school, pool, tern, berth, burst, lurk-ро муайян намоед.</text>
+      <option correct="true">{luk], {sku:l], {pu:l], {tə:n], {bə:Ɵ], {bə:st], {lə:k].</option>
+      <option>{lu:k], {sku:l], {pu:l], {tə:n], {bə:Ɵ], {bə:st], {lə:k].</option>
+      <option>{luk], {skul], {pul], {tə:n], {bə:Ɵ], {bə:st], {lə:k].</option>
+      <option>{lu:k], {skul], {pu:l], {tə:n], {bə:Ɵ], {bə:st], {lə:k].</option>
+    </question>
+
+    <question>
+      <text>Овози калимаҳои mare, mere, mire, mirth, more, murk, myrrh-ро муайян намоед.</text>
+      <option correct="true">{meə], {miə], {maɪə], {mɜ:Ɵ], {mɔ:], {mɜ:k], {mɜ:]</option>
+      <option>{ma:ə], {miə], {maɪə], {mɜ:Ɵ], {mɔ:], {mɜ:k], {mɜ:]</option>
+      <option>{meə], {mi:], {maɪə], {mɜ:Ɵ], {mɔ:], {mɜ:k], {mɜ:]</option>
+      <option>{meə], {miə], {maɪə], {mɜ:Ɵ], {mɔ:], {mɜ:k], {mɜ:h</option>
+    </question>
+
+    <question>
+      <text>Овози калимаҳоро муайян намоед: Sir, skirt, sire</text>
+      <option correct="true">Sir {sɜ:], skirt {skɜ:t], sire {saɪə]</option>
+      <option>Sir {ser], skirt {sket], sire {saɪə]</option>
+      <option>Sir {si:], skirt {ski:t], sire {saɪə]</option>
+      <option>Sir {sɜ:], skirt {skɜ:t], sire {sir]</option>
+    </question>
+
+    <question>
+      <text>Овози калимаҳоро муайян намоед: try, dye, type, myth, lynx, gym</text>
+      <option correct="true">try {traɪ], dye {daɪ], type {taɪp], myth {mɪƟ], lynx {lɪŋks], gym {dʒɪm]</option>
+      <option>try {tra], dye {dɪ], type {tɪp], myth {mɪƟ], lynx {lɪŋs], gym {dʒɪm]</option>
+      <option>try {traɪ], dye {daɪ], type {taɪp], myth {mɪf], lynx {lɪŋks], gym {ʒɪm]</option>
+      <option>try {trɪ], dye {dɪ], type {tɪp], myth {mɪf], lynx {lɪŋs], gym {dʒɪm]</option>
+    </question>
+
+    <question>
+      <text>Овози калимаҳоро муайян намоед: mute, cue, use, flue</text>
+      <option correct="true">mute {mju:t], cue {kju:] use {ju:z], flue {flu:]</option>
+      <option>mute {mjut], cue {kju] use {juz], flue {flu]</option>
+      <option>mute {mjut], cue {kju] use {juz], flue {flu]</option>
+      <option>mute {mju:t], cue {kju:] use {ju:z], flue {flju:]</option>
+    </question>
+
+    <question>
+      <text>Овози калимаҳоро муайян намоед: sun, nut, full, put</text>
+      <option correct="true">sun {sʌn], nut {nʌt], full {fʊl], put {pʊt]</option>
+      <option>sun {san], nut {nat], full {fʊl], put {pʊt]</option>
+      <option>sun {sʌn], nut {nʌt], full {fil], put {pit]</option>
+      <option>sun {sʌn], nut {nʌt], full {fil], put {pʊt]</option>
+    </question>
+
+    <question>
+      <text>Калимаҳоро муайян кунед: {bɘʊn], {sɘʊ], {hɘʊm]</text>
+      <option correct="true">bone, so, home</option>
+      <option>bon, soe, hommy</option>
+      <option>bone, so, hommy</option>
+      <option>bone, soe, home</option>
+    </question>
+
+    <question>
+      <text>Калимаҳоро муайян кунед: {bɔks], {pɔt], {dɔt], {sɔk]</text>
+      <option correct="true">box, pot, dot, sock</option>
+      <option>bocs, pot, dot, sock</option>
+      <option>box, pot, dot, sok</option>
+      <option>box, pot, doter, sock</option>
+    </question>
+
+    <question>
+      <text>Калимаҳоро муайян кунед: {faɪn], {taɪ], {kaɪt]</text>
+      <option correct="true">fine, tie, kite</option>
+      <option>fin, tie, kite</option>
+      <option>fine, tie, kit</option>
+      <option>fine, tied, kite</option>
+    </question>
+
+    <question>
+      <text>Калимаҳоро муайян кунед: {bɪt], {ðɪs], {pɪn], {zɪp]</text>
+      <option correct="true">bit, this, pin, zip</option>
+      <option>bite, this, pine, zip</option>
+      <option>bite, this, pin, zip</option>
+      <option>bit, this, pine, zip</option>
+    </question>
+
+    <question>
+      <text>Калимаҳоро муайян кунед: {si:d], {pi:t], {mi:]</text>
+      <option correct="true">cede, Pete, me</option>
+      <option>cide, Pete, me</option>
+      <option>cide, Pete, me</option>
+      <option>cid, Pit, me</option>
+    </question>
+
+    <question>
+      <text>Калимаҳоро муайян кунед: {pet], {vest], {let], {west]</text>
+      <option correct="true">pet, vest, let, west</option>
+      <option>Pete, vest, let, west</option>
+      <option>Pate, vest, let, west</option>
+      <option>Pete, pet, let, west</option>
+    </question>
+
+    <question>
+      <text>Калимаҳоро муайян кунед: {deɪt], {neɪm], {pleɪt]</text>
+      <option correct="true">date, name, plate</option>
+      <option>deit, name, plate</option>
+      <option>deit, name, plet</option>
+      <option>dite, nime, plate</option>
+    </question>
+
+    <question>
+      <text>Транскрипсияи дурустро муайян кунед: ant, thank, sham, bank</text>
+      <option correct="true">ant - {ænt], thank - {Ɵæŋk], sham - {ʃæm], bank - {bæŋk]</option>
+      <option>ant - {ent], thank - {Ɵeŋk], sham - {ʃem], bank - {beŋk]</option>
+      <option>ant - {ant], thank - {Ɵaŋk], sham - {ʃam], bank - {baŋk]</option>
+      <option>ant - {a:nt], thank - {Ɵa:ŋk], sham - {ʃa:m], bank - {ba:ŋk]</option>
+    </question>
+  </subject>
+
+  <subject id="rules">
+    <title>Қоидаҳои хониш ва интонатсия</title>
+    <icon>📖</icon>
+    <desc>Аспиратсия, ҳарфҳои хониш, зада ва оҳанг</desc>
+
+    <question>
+      <text>Аспиратсия гуфта чиро мефаҳмед?</text>
+      <option correct="true">Овози кутоҳи h пайваста дар талаффузи ҳарфҳои ҳамсадои беҷаранг.</option>
+      <option>Овози кутоҳи r пайваста дар талаффузи ҳарфҳои ҳамсадои беҷаранг.</option>
+      <option>Талаффузи ду ҳарфи ҳамсадоро дар як ҳиҷо аспиратсия меноманд.</option>
+      <option>Талаффузи ду ҳарфи садонокро дар як ҳиҷо аспиратсия меноманд.</option>
+    </question>
+
+    <question>
+      <text>Ҳарфҳои аспиратсия шаванда кадомҳоянд?</text>
+      <option correct="true">p, t, k</option>
+      <option>p, t, f</option>
+      <option>ph, h, k</option>
+      <option>l, s, f</option>
+    </question>
+
+    <question>
+      <text>Ҳарфҳои аспиратсия шаванда пас аз кадом ҳарф ҳолати аспиратсиро гум мекунанд?</text>
+      <option correct="true">Дар аввали калима, бештар пас аз ҳарфи "s" ва дар охири калима.</option>
+      <option>Дар аввали калима, бештар пас аз ҳарфи "z" ва дар охири калима.</option>
+      <option>Дар аввали калима, бештар пас аз ҳарфи "l" ва дар охири калима.</option>
+      <option>Дар аввали калима, бештар пас аз ҳарфи "r".</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "a" дар кадом ҳолат овози {a:] медиҳад?</text>
+      <option correct="true">Пеш аз ҳарфи r дар ҳиҷои баста; пеш аз ҳарфҳои t; l; n; s; f; u ва пас боз.</option>
+      <option>Танҳо пеш аз ҳарфи r дар ҳиҷои баста.</option>
+      <option>Танҳо пеш аз ҳарфҳои t; l; n; s; f; u ва пас боз бо ҳамсадои дигар.</option>
+      <option>Пеш аз ҳарфҳои t; l; n; s; f; u.</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "o" дар кадом ҳолат овози {ʌ] медиҳад?</text>
+      <option correct="true">Пеш аз ҳарфи "n" ва пас боз бо ҳамсадои дигар ояд.</option>
+      <option>Танҳо пеш аз ҳарфи "n".</option>
+      <option>Танҳо пеш аз ҳарфҳои l; m.</option>
+      <option>Пеш аз ҳарфҳои l; m, t, r, d; пеш аз ҳарфи "n" ва пас боз бо ҳамсадо.</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "o" дар кадом ҳолат овози {ɔ] медиҳад?</text>
+      <option correct="true">Дар ҳиҷои баста</option>
+      <option>Дар ҳиҷои кушода</option>
+      <option>Дар ҳиҷои шартии баста</option>
+      <option>Дар ҳиҷои кушода ва пеш аз ҳарфи r дар ҳиҷои баста</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "a" дар кадом ҳолат овози {ɔ:] медиҳад?</text>
+      <option correct="true">Пеш аз ҳарфҳои l; u; ва пас боз бо ҳамсадои дигар.</option>
+      <option>Дар ҳиҷои бастаи шартӣ.</option>
+      <option>Дар ҳиҷои бастаи шартӣ ва кушодаи шартӣ.</option>
+      <option>Пеш аз ҳарфҳои l; u; ва пас боз бо ҳамсадои дигар (варианти такрорӣ).</option>
+    </question>
+
+    <question>
+      <text>Кадоме аз садонокҳо овози {e] медиҳад?</text>
+      <option correct="true">Ҳарфи "e" дар ҳиҷои баста; комбинатсияи ҳарфҳои "ea"; комбинатсияи ҳарфҳои "ie"</option>
+      <option>Ҳарфи "e" дар ҳиҷои баста ва бастаи шартӣ; "ea"; "ie"</option>
+      <option>Ҳарфи "e" дар ҳиҷои бастаи шартӣ; "ea"; "ie"</option>
+      <option>Ҳарфи "e" дар ҳиҷои баста ва бастаи шартӣ</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "a" дар кадом ҳолат овози {ei] медиҳад?</text>
+      <option correct="true">Дар ҳиҷои кушода</option>
+      <option>Дар ҳиҷои кушода ва кушодаи шартӣ</option>
+      <option>Пеш аз ҳарфҳои t; l; n; s; f; u ва пас боз бо ҳамсадои дигар</option>
+      <option>Пеш аз ҳарфҳои t; l; n; s; f; u ва пас боз</option>
+    </question>
+
+    <question>
+      <text>Кадоме аз садонокҳо овози {ai] медиҳад?</text>
+      <option correct="true">Ҳарфҳои i ва y дар ҳиҷои кушода.</option>
+      <option>Ҳарфҳои i ва y дар ҳиҷои баста.</option>
+      <option>Ҳарфҳои i ва y дар ҳиҷои кушоди шартӣ.</option>
+      <option>Ҳарфҳои i ва y дар ҳиҷои бастаи шартӣ.</option>
+    </question>
+
+    <question>
+      <text>Кадоме аз садонокҳо овози {ɔi] медиҳад?</text>
+      <option correct="true">Комбинатсияи ҳарфҳои oi ва oy</option>
+      <option>Ҳарфҳои i ва y дар ҳиҷои кушода</option>
+      <option>Комбинатсияи ҳарфҳои oi ва oy (варианти такрорӣ)</option>
+      <option>Ҳарфҳои i ва y дар ҳиҷои кушода</option>
+    </question>
+
+    <question>
+      <text>Комбинатсияи кадоме аз ҳарфҳо овози {aʊ] медиҳад?</text>
+      <option correct="true">ow; ou</option>
+      <option>aw; au</option>
+      <option>ow; au</option>
+      <option>aw; ou</option>
+    </question>
+
+    <question>
+      <text>Кадоме аз ҳарфҳо овози {əʊ] медиҳад?</text>
+      <option correct="true">o дар ҳиҷои кушода; комбинатсияи ҳарфҳои ow; oa; oe</option>
+      <option>o дар ҳиҷои кушода ва баста; ow; oa; oe</option>
+      <option>o дар ҳиҷои кушода ва кушодаи шартӣ; ow; oa; oe</option>
+      <option>o дар ҳиҷои кушода ва бастаи шартӣ; ow; oa; oe</option>
+    </question>
+
+    <question>
+      <text>Узвҳои пассиви нутқ кадомҳоянд?</text>
+      <option correct="true">Дандонҳо, алвеола (милк), коми сахт.</option>
+      <option>Дандонҳо, алвеола (милк), коми сахт, забон.</option>
+      <option>Дандонҳо, алвеола (милк), коми сахт, ҳалқ.</option>
+      <option>Дандонҳо, дандон, коми сахт.</option>
+    </question>
+
+    <question>
+      <text>Ҳамсадоҳои забони англисӣ аз рӯи чанд принсип гурӯҳбандӣ карда мешаванд?</text>
+      <option correct="true">3</option>
+      <option>5</option>
+      <option>2</option>
+      <option>4</option>
+    </question>
+
+    <question>
+      <text>Ҳамсадоҳои забони англисӣ аз рӯи кадом принсип гурӯҳбандӣ карда мешаванд?</text>
+      <option correct="true">Аз рӯи фаолияти узви нутқ ва ҷои ба вуҷуд омадани монеа; аз рӯи иштироки пардаҳои савтӣ.</option>
+      <option>Аз рӯи ба вуҷуд омадани монеа; аз рӯи фаолияти узви нутқ ва ҷои ба вуҷуд омадани монеа.</option>
+      <option>Аз рӯи ба вуҷуд омадани монеа; аз рӯи фаолияти узви нутқ; аз рӯи иштироки пардаҳои савтӣ; аз рӯи иштироки забон.</option>
+      <option>Аз рӯи иштироки пардаҳои савтӣ</option>
+    </question>
+
+    <question>
+      <text>Транскрипсия чист?</text>
+      <option correct="true">Транскрипсия - ифодаи овозҳои нутқ ба воситаи хатҳои махсус мебошад.</option>
+      <option>Транскрипсия - ифодаи ҳарфҳо ба воситаи хатҳои махсус мебошад.</option>
+      <option>Транскрипсия - воситаи овозҳои махсус мебошад.</option>
+      <option>Транскрипсия - овоз мебошад.</option>
+    </question>
+
+    <question>
+      <text>Палатализатсия чист?</text>
+      <option correct="true">Нармшавии ҳамсадоҳо дар таъсири садонокҳои қатори аввал ва миёна (e, æ, i, i:, ə:, ə), ки пас аз он меоянд.</option>
+      <option>Ҳамсадоҳои зичи беҷаранги забони англисӣ: p, t, k ба воситаи палатализатсия талаффуз карда мешаванд.</option>
+      <option>Ба аспиратсия восита буда бо ҳамсадоҳо дар таъсири садонокҳои қатори аввал ва миёна.</option>
+      <option>Нармшавии ҳамсадоҳои p, t, k ки пас аз он меоянд, мебошад.</option>
+    </question>
+
+    <question>
+      <text>Садонокҳои забони англисӣ аз рӯи кадом принсипҳо гурӯҳбандӣ карда мешаванд?</text>
+      <option correct="true">Хусусияти ҳолати забон ва лаб</option>
+      <option>Хусусияти ҳолати лаб</option>
+      <option>Хусусияти ҳолати забон</option>
+      <option>Хусусияти ҳолати дандон</option>
+    </question>
+
+    <question>
+      <text>Зада дар калима чист?</text>
+      <option correct="true">Бошиддат талаффуз кардани як ҳиҷо нисбат ба дигар ҳиҷоҳои калима задаи калима мебошад.</option>
+      <option>Бо садонок талаффуз кардани як ҳиҷо нисбат ба дигар ҳиҷоҳои калима задаи калима мебошад.</option>
+      <option>Бошиддат талаффуз кардани як ҳарф нисбат ба дигар ҳарфҳои калима задаи калима мебошад.</option>
+      <option>Бошиддат талаффуз кардани як ҳамсадо нисбат ба дигар ҳамсадои калима задаи калима мебошад.</option>
+    </question>
+
+    <question>
+      <text>Задаи калима дар забони англисӣ бо кадом аломат ишора карда мешавад?</text>
+      <option correct="true">Бо аломати `</option>
+      <option>Бо аломати /</option>
+      <option>Бо аломати ҳ</option>
+      <option>Бо аломати *</option>
+    </question>
+
+    <question>
+      <text>Задаи калима дар куҷо гузошта мешавад?</text>
+      <option correct="true">Пеш аз ҳиҷои зададор гузошта мешавад</option>
+      <option>Пас аз ҳиҷои зададор гузошта мешавад</option>
+      <option>Дар болои ҳарфи зададор гузошта мешавад</option>
+      <option>Ҷавоби дуруст нест</option>
+    </question>
+
+    <question>
+      <text>Дар гуфтор кадом калимаҳо зада мегиранд?</text>
+      <option correct="true">Ҳиссаҳои мустақили нутқ; исм, сифат, феълҳои мустақил, зарф, шумора, ҷонишинҳои саволӣ ва ғайра зада мегиранд.</option>
+      <option>Дар забони англисӣ дар гуфтор асосан танҳо исм ва сифат зада мегиранд.</option>
+      <option>Калимаҳои ёридиҳанда, яъне пешоянду пайвандак, артикл, феълҳои модалӣ, ёридиҳанда ва ҷонишинҳо зада мегиранд.</option>
+      <option>Калимаҳои ёридиҳанда, яъне пешоянду пайвандак, артикл, феълҳои модалӣ, ёридиҳанда, ҷонишинҳо ва инчунин исм зада мегиранд.</option>
+    </question>
+
+    <question>
+      <text>Зада чанд навъ мешавад?</text>
+      <option correct="true">4</option>
+      <option>2</option>
+      <option>5</option>
+      <option>3</option>
+    </question>
+
+    <question>
+      <text>Навъҳои задаро интихоб намоед:</text>
+      <option correct="true">Вожавӣ, лафзӣ, фаръӣ ва мантиқӣ</option>
+      <option>Лафзӣ ва мантиқӣ</option>
+      <option>Танҳо вожавӣ</option>
+      <option>Ҳамаи ҷавобҳо нодурустанд</option>
+    </question>
+
+    <question>
+      <text>Дар луғатҳо ё ҳангоми алоҳида талаффуз кардани калима:</text>
+      <option correct="true">задаи вожавӣ истифода мешавад.</option>
+      <option>задаи лафзӣ истифода мешавад.</option>
+      <option>задаи фаръӣ истифода мешавад.</option>
+      <option>задаи мантиқӣ истифода мешавад.</option>
+    </question>
+
+    <question>
+      <text>Истифодаи зада дар гуфтор:</text>
+      <option correct="true">задаи лафзӣ мебошад.</option>
+      <option>задаи вожавӣ мебошад.</option>
+      <option>задаи фаръӣ мебошад.</option>
+      <option>задаи мантиқӣ мебошад.</option>
+    </question>
+
+    <question>
+      <text>Дар вожаҳои бисёрҳиҷогӣ дар поёни ҳиҷо зада гузошта шавад:</text>
+      <option correct="true">задаи фаръӣ мебошад.</option>
+      <option>задаи мантиқӣ мебошад.</option>
+      <option>задаи вожавӣ мебошад.</option>
+      <option>задаи лафзӣ мебошад.</option>
+    </question>
+
+    <question>
+      <text>Барои таъкиди ягон мафҳум гузошта шавад:</text>
+      <option correct="true">задаи мантиқӣ мебошад.</option>
+      <option>задаи лафзӣ мебошад.</option>
+      <option>задаи фаръӣ мебошад.</option>
+      <option>задаи вожавӣ мебошад.</option>
+    </question>
+
+    <question>
+      <text>Интонатсия чист?</text>
+      <option correct="true">Интонатсия ин воҳиди мураккаби фонетикӣ буда, аз оҳанг, тембр, темп, ритм, зада иборат мебошад.</option>
+      <option>Интонатсия ин воҳиди мураккаби фонетикӣ буда, аз зада иборат мебошад.</option>
+      <option>Интонатсия ин воҳиди мураккаби фонетикӣ буда, зада дар чумла мебошад.</option>
+      <option>Интонатсия ин воҳиди мураккаби фонетикӣ буда, аз оҳанг иборат мебошад.</option>
+    </question>
+
+    <question>
+      <text>Оҳанг гуфта чиро ифода мекунад?</text>
+      <option correct="true">Боло ё поён рафтани овозро ифода мекунад.</option>
+      <option>Танҳо поён рафтани овозро ифода мекунад.</option>
+      <option>Оҳанг ин боло рафтани овозро ифода мекунад.</option>
+      <option>Ҷавоби дуруст мавҷуд нест.</option>
+    </question>
+
+    <question>
+      <text>Вобаста аз мақсади муошират оҳанг чи гуна мебошад?</text>
+      <option correct="true">болораванда ё поёнраванда мебошад.</option>
+      <option>болораванда, поёнраванда ва миёна мебошад.</option>
+      <option>танҳо поёнраванда мебошад.</option>
+      <option>миёна мебошад.</option>
+    </question>
+
+    <question>
+      <text>Оҳанги поёнраванда гуфта чиро ифода мекунад?</text>
+      <option correct="true">Одатан ба итмом расидани фикрро ифода мекунад.</option>
+      <option>Ҷумлаи саволиро ифода мекунад.</option>
+      <option>Ҷумлаи хитобиро ифода мекунад.</option>
+      <option>Одатан ба оғози фикрро ифода мекунад.</option>
+    </question>
+
+    <question>
+      <text>Ҷумлаҳои эмотсионалӣ, тасдиқӣ, саволҳои махсус, амр, хитоб бо кадом оҳанг талаффуз карда мешаванд?</text>
+      <option correct="true">Овози поёнраванда - Low Fall</option>
+      <option>Овози болораванда – Low Rise</option>
+      <option>Овози поёнраванда ва овози болораванда</option>
+      <option>Ҷавоби мувофиқ надорад.</option>
+    </question>
+
+    <question>
+      <text>Тембр чист?</text>
+      <option correct="true">ифодаи ҳиссиёт бо овоз мебошад.</option>
+      <option>ифодаи рафтор бо овоз мебошад.</option>
+      <option>ифодаи эмотсия бо овоз мебошад.</option>
+      <option>ҷавоби дуруст нест.</option>
+    </question>
+
+    <question>
+      <text>Ритм чист?</text>
+      <option correct="true">пай дар пай омадани ҳиҷоҳои зададор ва безада дар ҷумла мебошад.</option>
+      <option>ҳиҷоҳои зададор ва безада дар ҷумла мебошад.</option>
+      <option>пай дар пай омадани ҳиҷоҳои зададор дар ҷумла мебошад.</option>
+      <option>ҳиҷоҳои безада дар ҷумла мебошад.</option>
+    </question>
+
+    <question>
+      <text>Темп чист?</text>
+      <option correct="true">суръати ифодаи фикр мебошад.</option>
+      <option>пай дар пай омадани ҳиҷоҳои зададор ва безада дар ҷумла мебошад.</option>
+      <option>ифодаи ҳиссиёт бо овоз мебошад.</option>
+      <option>ҷавоби дуруст нест.</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "S" дар кадом ҳолат бо овози {s] талаффуз карда мешавад?</text>
+      <option correct="true">дар аввали калима ояд; пеш аз ҳамсадо ояд.</option>
+      <option>танҳо дар аввали калима ояд.</option>
+      <option>пас аз ҳамсадои чарангдор.</option>
+      <option>дар аввали калима ояд; пеш аз ҳамсадо ояд (варианти такрорӣ).</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "S" дар кадом ҳолат бо овози {z] талаффуз карда мешавад?</text>
+      <option correct="true">дар мобайни садонокҳо; дар охири калима пас аз садонокҳо.</option>
+      <option>дар охири калима пас аз садонокҳои беҷаранг.</option>
+      <option>пеш аз ҳамсадо, дар охири калима пас аз садонокҳои беҷаранг ва ҷарангдор.</option>
+      <option>ҷавоби дуруст нест.</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "ss" бо кадом овози фонетикӣ талаффуз карда мешавад?</text>
+      <option correct="true">одатан "s"</option>
+      <option>одатан "ʃ"</option>
+      <option>одатан "ʒ"</option>
+      <option>одатан "tʃ"</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "S" дар кадом ҳолат бо овози {ʃ] талаффуз карда мешавад?</text>
+      <option correct="true">Sh</option>
+      <option>Ch</option>
+      <option>Th</option>
+      <option>Ck</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "S" пеш аз суффикс ояд дар кадом ҳолат бо овози {ʃ] талаффуз карда мешавад?</text>
+      <option correct="true">пас аз ҳамсадо ояд</option>
+      <option>пас аз садонок ояд</option>
+      <option>пеш аз суффикс талаффуз намегардад.</option>
+      <option>ҷавоби дуруст надорад.</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "S" пеш аз суффикс ояд бо кадом овоз талаффуз карда мешавад?</text>
+      <option correct="true">{ʃ]; {ʒ]</option>
+      <option>{ʃ]; {tʒ]</option>
+      <option>{tʃ]; {ʒ]</option>
+      <option>{tʃ]; {ʃ]</option>
+    </question>
+
+    <question>
+      <text>Ҳарфи "S" пеш аз суффикс ояд дар кадом ҳолат бо овози {ʒ] талаффуз карда мешавад?</text>
+      <option correct="true">пас аз садонок ояд</option>
+      <option>пас аз ҳамсадо ояд</option>
+      <option>пас аз садоноки дароз ояд</option>
+      <option>пас аз ҳамсадои ҷарангдор ояд</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат ҳарфи "c" бо овози {s] талаффуз мегардад?</text>
+      <option correct="true">пеш садонокҳои e, i, y ояд</option>
+      <option>пас аз садонокҳои e, i, y ояд</option>
+      <option>пеш садонокҳои "a" ва "o" ояд</option>
+      <option>танҳо пеш садонокҳо ояд</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат ҳарфи "c" бо овози {k] талаффуз мегардад?</text>
+      <option correct="true">пеш аз садонокҳои a, o, u ояд</option>
+      <option>пеш аз садонокҳои e, i, y ояд</option>
+      <option>пеш аз ҳамсадоҳо ояд</option>
+      <option>танҳо пеш аз ҳамсадои "k" ояд</option>
+    </question>
+
+    <question>
+      <text>Ҳарфҳои "с" бо "k" дар талаффуз?</text>
+      <option correct="true">{k]</option>
+      <option>{s]</option>
+      <option>{ʃ]</option>
+      <option>{f]</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат ҳарфи "x" бо овози {ks] талаффуз мегардад?</text>
+      <option correct="true">дар охири ҳиҷо ва калима</option>
+      <option>дар мобайни калима</option>
+      <option>дар аввали ҳиҷо</option>
+      <option>пеш аз ҳиҷои зададор</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат ҳарфи "x" бо овози {gz] талаффуз мегардад?</text>
+      <option correct="true">пеш аз ҳиҷои зададор</option>
+      <option>дар аввали калима</option>
+      <option>дар охири калима</option>
+      <option>дар мобайни калима</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат ҳарфи "x" бо овози {z] талаффуз мегардад?</text>
+      <option correct="true">дар аввали калима</option>
+      <option>дар мобайни калима</option>
+      <option>дар охири калима</option>
+      <option>дар аввали калимаи зададор</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат ҳарфи "G" бо овози {dʒ] талаффуз мегардад?</text>
+      <option correct="true">пеш аз садонокҳои e, i, y</option>
+      <option>пас аз садонокҳои e, i, y</option>
+      <option>танҳо пас аз садоноки "i"</option>
+      <option>пеш аз садонокҳо ғайри ҳарфҳои e, i, y</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат ҳарфи "g" дар талаффуз бо овози {g] талаффуз мегардад?</text>
+      <option correct="true">пеш аз садонокҳои a, o, u</option>
+      <option>пас аз садонокҳои a, o, u</option>
+      <option>пеш аз садоноки "u"</option>
+      <option>пас аз садонокҳои a, o</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат ҳарфи "Q" бо овози {kw] талаффуз мегардад?</text>
+      <option correct="true">танҳо дар комбинатсияи "qu" ба назар мерасад</option>
+      <option>танҳо дар комбинатсияи "qw" ба назар мерасад</option>
+      <option>танҳо дар комбинатсияи "que" ба назар мерасад</option>
+      <option>танҳо дар комбинатсияи "qwo" ба назар мерасад</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат комбинатсияи ҳарфҳои "ch" бо овози {tʃ] талаффуз мегардад?</text>
+      <option correct="true">дар бештари калимаҳои англисӣ</option>
+      <option>дар калимаҳои аз юнонӣ гирифта шуда</option>
+      <option>дар калимаҳои аз хитоӣ гирифта шуда</option>
+      <option>дар калимаҳои аз фаронсавӣ гирифта шуда</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат комбинатсияи ҳарфҳои "ch" бо овози {k] талаффуз мегардад?</text>
+      <option correct="true">дар калимаҳои аз фаронсавӣ гирифта шуда</option>
+      <option>дар калимаҳои аз фаронсавӣ гирифта шуда (варианти такрорӣ)</option>
+      <option>дар бештари калимаҳои англисӣ</option>
+      <option>дар калимаҳои аз хитоӣ гирифта шуда</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат комбинатсияи ҳарфҳои "ch" бо овози {ʃ] талаффуз мегардад?</text>
+      <option correct="true">дар калимаҳои аз фаронсавӣ гирифта шуда</option>
+      <option>дар калимаҳои аз юнонӣ гирифта шуда</option>
+      <option>дар бештари калимаҳои англисӣ</option>
+      <option>дар калимаҳои аз хитоӣ гирифта шуда</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат комбинатсияи ҳарфҳои "th" бо овози {θ] талаффуз мегардад?</text>
+      <option correct="true">дар аввали исм, феъл, сифат ва зарф</option>
+      <option>пеш аз ва пас аз ҳамсадо</option>
+      <option>танҳо дар охири калима</option>
+      <option>дар ҷонишинҳо</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат комбинатсияи ҳарфҳои "th" бо овози {ð] талаффуз мегардад?</text>
+      <option correct="true">дар артиклҳо ва ҷонишинҳо; дар байни садонокҳо</option>
+      <option>дар байни ҳамсадоҳо</option>
+      <option>дар охири калима; дар аввали калимаҳои исму сифат</option>
+      <option>дар исмҳои беҷон</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат комбинатсияи ҳарфҳои "Ng" бо овози {ŋ] талаффуз мегардад?</text>
+      <option correct="true">дар охири калима</option>
+      <option>дар мобайни калима</option>
+      <option>дар аввалу охири калима</option>
+      <option>дар калимаҳои якҳиҷогӣ</option>
+    </question>
+
+    <question>
+      <text>Дар кадом ҳолат комбинатсияи ҳарфҳои "Ng" бо овози {ŋg] талаффуз мегардад?</text>
+      <option correct="true">дар дохили калима</option>
+      <option>дар аввали калима</option>
+      <option>дар охири калима</option>
+      <option>ин гуна овоз мавҷуд нест</option>
+    </question>
+
+    <question>
+      <text>Комбинатсияи кадом ҳарфҳо овози {ð] ва {θ] ро дар талаффуз дорад?</text>
+      <option correct="true">Th</option>
+      <option>Tk</option>
+      <option>Ck</option>
+      <option>Sh</option>
+    </question>
+
+    <question>
+      <text>Комбинатсияи кадом ҳарфҳо овози {ʃ] ро дар талаффуз дорад?</text>
+      <option correct="true">Sh</option>
+      <option>Ch</option>
+      <option>Th</option>
+      <option>Ph</option>
+    </question>
+
+    <question>
+      <text>Хондани ҳарфи садонок аз чанд чиз вобаста аст?</text>
+      <option correct="true">3</option>
+      <option>2</option>
+      <option>1</option>
+      <option>4</option>
+    </question>
+
+    <question>
+      <text>Хондани ҳарфи садонок аз чӣ вобаста аст?</text>
+      <option correct="true">зада, намуди ҳиҷо, ҳарфи ҳамсоя</option>
+      <option>танҳо аз зада</option>
+      <option>танҳо аз ҳиҷо</option>
+      <option>танҳо аз комбинатсияи ҳарфҳо</option>
+    </question>
+
+    <question>
+      <text>Оё овозҳои ҳарфи садонок вобаста ба зада ва ё безада будани ҳиҷо дигаргун хонда мешавад?</text>
+      <option correct="true">Бале</option>
+      <option>Не</option>
+      <option>на ҳамавақт</option>
+      <option>агар калима решаи юнонӣ дошта бошад.</option>
+    </question>
+  </subject>
+</tests>
