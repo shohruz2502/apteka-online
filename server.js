@@ -26,7 +26,7 @@ app.get('/api/health', (req, res) => {
 
 // Для всех остальных маршрутов отдаем index.html
 app.get('*', (req, res) => {
-  res.sendFile(path.join(publicDir, 'index.html'));
+  res.sendFile(path.join(publicDir, 'Тестҳо — 6 фан.html'));
 });
 
 module.exports = app;
